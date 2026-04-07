@@ -1,0 +1,212 @@
+export const patientMap = {
+  amaka: {
+    key: "amaka",
+    name: "Amaka Osei",
+    initials: "AO",
+    subtitle: "F | 34 yrs | ID #1042",
+    rightPanelId: "ID #1042 | Chair 1 | 8:00 AM",
+    headerId: "#1042",
+    color: { bg: "var(--teal-l)", text: "var(--teal-d)" },
+    contact: { phone: "+234 801 234 5678", email: "amaka.osei@mail.com", location: "Victoria Island, Lagos" },
+    flags: ["Penicillin allergy", "Metformin", "Anxious patient"],
+    reminders: ["Penicillin", "Metformin", "Anxious"],
+    visits: [
+      { title: "Check-up & Scaling", date: "Mar 15, 2025", note: "Plaque removed, good healing", color: "var(--teal)" },
+      { title: "Crown Prep #14", date: "Jan 8, 2025", note: "Temp crown placed, impression taken", color: "var(--purple)" },
+      { title: "Composite Filling #21", date: "Oct 3, 2024", color: "var(--amber)" },
+    ],
+    plan: [
+      { tooth: "#14", procedure: "Zirconia Crown Delivery", date: "Apr 12, 2025", cost: "N85,000", status: "Pending Lab", tone: "pending" },
+      { tooth: "#21", procedure: "Composite Restoration", date: "Apr 19, 2025", cost: "N35,000", status: "Scheduled", tone: "scheduled" },
+      { tooth: "#36", procedure: "Root Canal Treatment", date: "May 3, 2025", cost: "N120,000", status: "Planned", tone: "planned" },
+      { tooth: "ALL", procedure: "Scaling & Polishing (6-month recall)", date: "Sep 15, 2025", cost: "N25,000", status: "Recall", tone: "recall", faded: true },
+    ],
+    estimate: "N265,000",
+    insuranceCover: "N80,000 (HMO)",
+    billingSummary: [
+      { label: "Outstanding", value: "N45,000", color: "var(--red)" },
+      { label: "Paid (YTD)", value: "N210,000", color: "var(--teal)" },
+      { label: "Insurance", value: "N80,000", color: "var(--blue)" },
+    ],
+    billingRows: [
+      { description: "Crown Preparation #14", date: "Jan 8", amount: "N85,000", status: "Paid", tone: "paid" },
+      { description: "Check-up & Scaling", date: "Mar 15", amount: "N25,000", status: "Unpaid", tone: "unpaid" },
+      { description: "Composite Filling #21", date: "Oct 3", amount: "N35,000", status: "Paid", tone: "paid" },
+    ],
+    notes: [
+      {
+        title: "Clinical Note - Dr. Reeves",
+        date: "Mar 15, 2025",
+        tone: "var(--teal)",
+        textColor: "var(--teal-d)",
+        body: "Patient presented for routine check-up. Moderate calculus deposits removed. Slight inflammation at #14 noted. Patient reminded to floss posterior regions. Crown delivery scheduled for April.",
+      },
+      {
+        title: "Nurse Note - Sr. Ngozi",
+        date: "Mar 15, 2025",
+        tone: "var(--amber)",
+        textColor: "var(--amber-d)",
+        body: "Patient was anxious upon arrival. Required extra time to settle. Vitals: BP 118/75, pulse 82. No adverse reaction to local anesthetic.",
+      },
+    ],
+    chartDetails: {
+      defaultTooth: "14",
+      summary: "Crown preparation in progress. Zirconia pending from lab.",
+      entries: [
+        { label: "Crown Preparation", date: "Jan 8, 2025" },
+        { label: "Temp crown placed", date: "Jan 8, 2025" },
+        { label: "Zirconia - pending lab", date: "Pending" },
+      ],
+    },
+    labFiles: [
+      { label: "LAB", title: "Crown Design - #14", sub: "Zirconia | LagosDental Lab | Pending", tone: "pending", color: { bg: "var(--purple-l)", text: "var(--purple-d)" } },
+      { label: "STL", title: "Impression Scan #14", sub: "3Shape file | Jan 8, 2025", tone: "ready", color: { bg: "var(--teal-l)", text: "var(--teal-d)" } },
+      { label: "PDF", title: "Blood Test Results", sub: "Pre-surgery workup | Dec 2024", tone: "ready", color: { bg: "var(--blue-l)", text: "var(--blue-d)" } },
+    ],
+  },
+  emeka: {
+    key: "emeka",
+    name: "Emeka Nwosu",
+    initials: "EN",
+    subtitle: "M | 41 yrs | ID #0873",
+    rightPanelId: "ID #0873 | Chair 2 | 9:00 AM",
+    headerId: "#0873",
+    color: { bg: "var(--blue-l)", text: "var(--blue-d)" },
+    contact: { phone: "+234 803 222 1901", email: "emeka.nwosu@mail.com", location: "Lekki Phase 1, Lagos" },
+    flags: ["Latex sensitivity", "Hypertension meds", "Needs follow-up"],
+    reminders: ["Latex", "Amlodipine", "Follow-up"],
+    visits: [
+      { title: "Consultation and Prep", date: "Feb 28, 2025", note: "Crown prep completed, bite captured", color: "var(--purple)" },
+      { title: "Temporary Crown Check", date: "Mar 8, 2025", note: "Margins stable and comfortable", color: "var(--blue)" },
+      { title: "Hygiene Visit", date: "Dec 2, 2024", color: "var(--teal)" },
+    ],
+    plan: [
+      { tooth: "#16", procedure: "Final Crown Delivery", date: "Apr 10, 2025", cost: "N95,000", status: "Pending Lab", tone: "pending" },
+      { tooth: "#16", procedure: "Occlusion Review", date: "Apr 17, 2025", cost: "N15,000", status: "Scheduled", tone: "scheduled" },
+      { tooth: "#24", procedure: "Composite Repair", date: "May 7, 2025", cost: "N28,000", status: "Planned", tone: "planned" },
+    ],
+    estimate: "N138,000",
+    insuranceCover: "N40,000 (Employer Plan)",
+    billingSummary: [
+      { label: "Outstanding", value: "N32,000", color: "var(--red)" },
+      { label: "Paid (YTD)", value: "N180,000", color: "var(--teal)" },
+      { label: "Insurance", value: "N40,000", color: "var(--blue)" },
+    ],
+    billingRows: [
+      { description: "Crown Preparation #16", date: "Feb 28", amount: "N95,000", status: "Paid", tone: "paid" },
+      { description: "Impression Retake", date: "Mar 8", amount: "N18,000", status: "Paid", tone: "paid" },
+      { description: "Delivery Balance", date: "Apr 10", amount: "N32,000", status: "Unpaid", tone: "unpaid" },
+    ],
+    notes: [
+      { title: "Clinical Note - Dr. Reeves", date: "Mar 8, 2025", tone: "var(--teal)", textColor: "var(--teal-d)", body: "Temporary crown reviewed. Gingival response improved. Final zirconia unit expected from lab next week." },
+      { title: "Front Desk Note - Kemi", date: "Mar 8, 2025", tone: "var(--amber)", textColor: "var(--amber-d)", body: "Patient requested SMS reminders for delivery appointment and prefers afternoon slots." },
+    ],
+    chartDetails: {
+      defaultTooth: "16",
+      summary: "Final crown case active. Delivery visit booked next week.",
+      entries: [
+        { label: "Prep completed", date: "Feb 28, 2025" },
+        { label: "Shade confirmed", date: "Mar 8, 2025" },
+        { label: "Final crown delivery", date: "Scheduled" },
+      ],
+    },
+    labFiles: [
+      { label: "LAB", title: "Zirconia Unit - #16", sub: "Milled and glazing in progress", tone: "pending", color: { bg: "var(--purple-l)", text: "var(--purple-d)" } },
+      { label: "PDF", title: "Occlusion Photos", sub: "Chairside capture | Mar 8, 2025", tone: "ready", color: { bg: "var(--blue-l)", text: "var(--blue-d)" } },
+    ],
+  },
+  fatimah: {
+    key: "fatimah",
+    name: "Fatimah Bello",
+    initials: "FB",
+    subtitle: "F | 29 yrs | ID #1156",
+    rightPanelId: "ID #1156 | Chair 1 | 10:15 AM",
+    headerId: "#1156",
+    color: { bg: "var(--purple-l)", text: "var(--purple-d)" },
+    contact: { phone: "+234 805 901 6674", email: "fatimah.bello@mail.com", location: "Ikoyi, Lagos" },
+    flags: ["No known allergies", "Whitening inquiry", "Review X-rays"],
+    reminders: ["No allergies", "X-ray review", "Whitening consult"],
+    visits: [
+      { title: "X-Ray and Consult", date: "Mar 22, 2025", note: "Posterior sensitivity investigated", color: "var(--blue)" },
+      { title: "Prophy Visit", date: "Jan 14, 2025", note: "Overall oral hygiene improved", color: "var(--teal)" },
+    ],
+    plan: [
+      { tooth: "#24", procedure: "Composite Restoration", date: "Apr 16, 2025", cost: "N30,000", status: "Scheduled", tone: "scheduled" },
+      { tooth: "#33", procedure: "Sensitivity Review", date: "Apr 30, 2025", cost: "N12,000", status: "Planned", tone: "planned" },
+    ],
+    estimate: "N42,000",
+    insuranceCover: "N0",
+    billingSummary: [
+      { label: "Outstanding", value: "N12,000", color: "var(--red)" },
+      { label: "Paid (YTD)", value: "N58,000", color: "var(--teal)" },
+      { label: "Insurance", value: "N0", color: "var(--blue)" },
+    ],
+    billingRows: [
+      { description: "Imaging Review", date: "Mar 22", amount: "N12,000", status: "Unpaid", tone: "unpaid" },
+      { description: "Prophy Visit", date: "Jan 14", amount: "N20,000", status: "Paid", tone: "paid" },
+    ],
+    notes: [
+      { title: "Clinical Note - Dr. Reeves", date: "Mar 22, 2025", tone: "var(--teal)", textColor: "var(--teal-d)", body: "PA and bitewing images reviewed. Caries noted on #24. Discussed restoration and whitening timeline after treatment." },
+    ],
+    chartDetails: {
+      defaultTooth: "24",
+      summary: "Radiographic finding on #24. Restoration recommended.",
+      entries: [
+        { label: "Bitewing captured", date: "Mar 22, 2025" },
+        { label: "Caries detected", date: "Mar 22, 2025" },
+      ],
+    },
+    labFiles: [{ label: "PNG", title: "Bitewing Set", sub: "Imaging bundle | Mar 22, 2025", tone: "ready", color: { bg: "var(--blue-l)", text: "var(--blue-d)" } }],
+  },
+  chidi: {
+    key: "chidi",
+    name: "Chidi Mensah",
+    initials: "CM",
+    subtitle: "M | 37 yrs | ID #0991",
+    rightPanelId: "ID #0991 | Chair 3 | 11:00 AM",
+    headerId: "#0991",
+    color: { bg: "var(--amber-l)", text: "var(--amber-d)" },
+    contact: { phone: "+234 809 440 9810", email: "chidi.mensah@mail.com", location: "Yaba, Lagos" },
+    flags: ["Consent pending", "Anxious", "Post-op call needed"],
+    reminders: ["Consent", "Anxious", "Post-op"],
+    visits: [
+      { title: "Surgical Review", date: "Jan 10, 2025", note: "Impacted lower molar discussed", color: "var(--coral)" },
+      { title: "Medication Review", date: "Jan 16, 2025", note: "No contraindications recorded", color: "var(--amber)" },
+    ],
+    plan: [
+      { tooth: "#38", procedure: "Surgical Extraction", date: "Apr 1, 2025", cost: "N120,000", status: "Scheduled", tone: "scheduled" },
+      { tooth: "#38", procedure: "Post-op Review", date: "Apr 8, 2025", cost: "N10,000", status: "Planned", tone: "planned" },
+    ],
+    estimate: "N130,000",
+    insuranceCover: "N20,000 (HMO)",
+    billingSummary: [
+      { label: "Outstanding", value: "N110,000", color: "var(--red)" },
+      { label: "Paid (YTD)", value: "N20,000", color: "var(--teal)" },
+      { label: "Insurance", value: "N20,000", color: "var(--blue)" },
+    ],
+    billingRows: [
+      { description: "Surgical Deposit", date: "Mar 29", amount: "N20,000", status: "Paid", tone: "paid" },
+      { description: "Extraction Balance", date: "Apr 1", amount: "N110,000", status: "Unpaid", tone: "unpaid" },
+    ],
+    notes: [
+      { title: "Clinical Note - Dr. Reeves", date: "Apr 1, 2025", tone: "var(--teal)", textColor: "var(--teal-d)", body: "Lower left third molar remains symptomatic. Consent and escort confirmation still pending before surgery slot." },
+      { title: "Front Desk Note - Kemi", date: "Apr 1, 2025", tone: "var(--amber)", textColor: "var(--amber-d)", body: "Patient contacted regarding unsigned consent form. Follow-up call scheduled before arrival." },
+    ],
+    chartDetails: {
+      defaultTooth: "38",
+      summary: "Extraction case active. Consent still needed before procedure starts.",
+      entries: [
+        { label: "Panoramic review", date: "Jan 10, 2025" },
+        { label: "Surgery planned", date: "Apr 1, 2025" },
+      ],
+    },
+    labFiles: [{ label: "PDF", title: "Pre-op Instructions", sub: "Shared with patient | Mar 30, 2025", tone: "ready", color: { bg: "var(--blue-l)", text: "var(--blue-d)" } }],
+  },
+};
+
+export const appointments = [
+  { patientKey: "amaka", chair: "Chair 1", type: "check", height: 50, procedure: "Check-up & Cleaning", time: "8:00 - 8:45" },
+  { patientKey: "emeka", chair: "Chair 2", type: "crown", height: 70, procedure: "Crown Preparation", time: "9:00 - 10:00" },
+  { patientKey: "fatimah", chair: "Chair 1", type: "xray", height: 40, procedure: "X-Ray + Consultation", time: "10:15 - 10:45" },
+  { patientKey: "chidi", chair: "Chair 3", type: "surgery", height: 80, procedure: "Surgical Extraction #38", time: "11:00 - 12:15" },
+];
